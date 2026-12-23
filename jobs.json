@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:34:43.707444+00:00",
+  "generated_at": "2026-12-23T19:40:29.030005+00:00",
   "scanner_version": "3.0",
   "min_fit": 70,
   "profile": {
@@ -8,8 +8,8 @@
     "experience_years": 3.75
   },
   "summary": {
-    "jobs_fetched": 58,
-    "jobs_matching": 2,
+    "jobs_fetched": 57,
+    "jobs_matching": 1,
     "daily_review_cap": 30
   },
   "jobs": [
@@ -37,35 +37,6 @@
         "prompt engineering",
         "conversational ai",
         "python",
-        "ai agents"
-      ],
-      "source": "Greenhouse",
-      "updated_at": "2026-10-19T14:22:44-04:00",
-      "created_at": null
-    },
-    {
-      "title": "Forward Deployed Product Manager - AI Agent (EMEA)",
-      "company": "cresta",
-      "location": "United Kingdom (Remote)",
-      "url": "https://job-boards.greenhouse.io/cresta/jobs/5068157008",
-      "fit": 83,
-      "quality": "Strong match",
-      "reason": "Related target role; Approximately 5 years; Remote - India eligibility unclear; 7 relevant skill matches; 24 profile-alignment bonus",
-      "tags": [
-        "Preferred role",
-        "AI/GenAI",
-        "API",
-        "Support",
-        "Voice/Conversational AI",
-        "Remote eligibility unclear"
-      ],
-      "matched_skills": [
-        "rest",
-        "api",
-        "customer support",
-        "llm",
-        "ai agent",
-        "conversational ai",
         "ai agents"
       ],
       "source": "Greenhouse",
